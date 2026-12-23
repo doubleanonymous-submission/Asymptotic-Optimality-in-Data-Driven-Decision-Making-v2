@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+results_test/
+gauss_results_test/
+gauss_images_test/
+gauss_shift_results_test/
+gauss_shift_images_test/
+Images/
+results/table_*.tex
+gauss_images/
+gauss_shift_images/
+checks/results/*_quick.txt
