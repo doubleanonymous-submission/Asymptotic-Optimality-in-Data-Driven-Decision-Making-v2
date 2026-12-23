@@ -1,0 +1,14 @@
+% table_runtime.tex: written by paper_tables.py from results/RT.npy
+\begin{tabular}{lrrrr}
+\hline
+method / $d$ & 8 & 50 & 200 & 800\\
+\hline
+SAA & 0 / 0.0 & 0 / 0.0 & 0 / 0.0 & 0 / 0.0\\
+KL-DRO & 18 / 0.5 & 19 / 0.9 & 21 / 2.8 & 23 / 7.9\\
+Wasserstein-DRO & 16 / 0.7 & 21 / 6.6 & 87 / 94.6 & 1778 / --\\
+hard rate-ball, $g=c$ & 178 / 4.9 & 184 / 8.8 & 206 / 24.5 & 658 / 87.7\\
+soft, $g=c$ & 91 / 2.5 & 98 / 4.6 & 107 / 13.0 & 332 / 43.0\\
+hard rate-ball, $g=\mathsf{Regret}$ & 2177 / 72.1 & 2604 / 451.2 & 6855 / -- & 136651 / --\\
+soft, $g=\mathsf{Regret}$ & 1128 / 37.0 & 1330 / 230.6 & 3397 / -- & 59620 / --\\
+\hline
+\end{tabular}

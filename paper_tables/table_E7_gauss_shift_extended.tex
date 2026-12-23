@@ -1,0 +1,13 @@
+% table_E7_gauss_shift_extended.tex: written by paper_tables.py from gauss_shift_results/E7.npy
+\begin{tabular}{l|rrr|rrr}
+\hline
+ & $n=10$ & $n=100$ & $n=\infty$ & \multicolumn{3}{c}{$n=\infty$}\\
+ &  &  &  & central & outer & worst-law\\
+\hline
+\gls{SAA} & 53.7 & 28.1 & 20.8 & 22.5 & 18.3 & 22.5\\
+robust plug-in & 52.7 & 21.0 & 5.6 & 5.6 & 5.6 & 5.6\\
+soft non-robust, $g=\regret$, $\beta=\alpha=1$ & 44.6 & 17.2 & 10.1 & 9.5 & 11.1 & 24.6\\
+soft robust, $g=\regret$, $\beta=\alpha=1$ & 39.5 & 11.1 & 5.7 & 3.2 & 9.5 & 16.2\\
+hard robust, $g=\regret$ & 29.2 & 8.8 & 6.0 & 2.7 & 11.0 & 20.7\\
+\hline
+\end{tabular}

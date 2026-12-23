@@ -1,0 +1,10 @@
+d=50, 10 laws x 3 random vertex sources x 1 path; regrets in 1e-3
+n=50: SAA mean 12.036
+  rsoft_r1: mean A 8.320  C 8.319  mean(A-C) +0.0015  max|A-C| 0.0158  #paths A<C 12, A>C 18 of 30
+  rhard_r : mean A 4.735  C 4.736  mean(A-C) -0.0003  max|A-C| 0.0105  #paths A<C 16, A>C 14 of 30
+  rplugin : mean A 8.844  C 8.843  mean(A-C) +0.0009  max|A-C| 0.0102  #paths A<C 14, A>C 16 of 30
+d=50, 10 laws x 3 random vertex sources x 1 path; regrets in 1e-3
+n=1000: SAA mean 7.479
+  rsoft_r1: mean A 8.657  C 8.657  mean(A-C) -0.0000  max|A-C| 0.0154  #paths A<C 14, A>C 16 of 30
+  rhard_r : mean A 9.221  C 9.221  mean(A-C) -0.0008  max|A-C| 0.0139  #paths A<C 16, A>C 14 of 30
+  rplugin : mean A 8.466  C 8.466  mean(A-C) -0.0005  max|A-C| 0.0135  #paths A<C 17, A>C 13 of 30

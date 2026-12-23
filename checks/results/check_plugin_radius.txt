@@ -1,0 +1,10 @@
+d=8: 20 laws x 8 sources, 139s
+  radius 1e-9 vs stored E2L regrets: max |diff| = 0.000e+00
+  radius 0 vs radius 1e-9, per source: max |diff| = 6.118e-06, mean |diff| = 1.321e-06
+  LSM limit per law: max |diff| = 6.118e-06; mean LSM (1e-3): 1e-9 16.8220, 0 16.8209; worst law: 35.9844 vs 35.9837
+  wins vs SAA: 1e-9 0.45, 0 0.45
+d=50: 3 laws x 50 sources, 872s
+  radius 1e-9 vs stored E2L regrets: max |diff| = 0.000e+00
+  radius 0 vs radius 1e-9, per source: max |diff| = 2.803e-06, mean |diff| = 1.869e-08
+  LSM limit per law: max |diff| = 0.000e+00; mean LSM (1e-3): 1e-9 16.6440, 0 16.6440; worst law: 19.5524 vs 19.5524
+  wins vs SAA: 1e-9 0.67, 0 0.67
